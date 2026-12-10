@@ -9,14 +9,14 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 **Description:** Set up root `pnpm` + Turborepo workspace configuration, strict TypeScript base config, ESLint 9 flat config + Prettier, `.env.example`, `.gitignore`, and `docker-compose.yml` for PostgreSQL 16, along with the `packages/shared` package skeleton and a baseline health contract schema + unit test.
 
 **Acceptance criteria:**
-- [ ] Root `pnpm-workspace.yaml`, `turbo.json` (`build`, `dev`, `lint`, `typecheck`, `test`), `tsconfig.base.json` (`strict: true`, `noUncheckedIndexedAccess: true`), `eslint.config.mjs`, `.prettierrc`, `.gitignore`, `.env.example`, and `docker-compose.yml` (`postgres:16-alpine` on `5432`) exist.
-- [ ] `packages/shared` has zero Node-only or browser-only runtime dependencies and exports `healthResponseSchema`.
-- [ ] `health.schema.spec.ts` passes under Vitest.
+- [x] Root `pnpm-workspace.yaml`, `turbo.json` (`build`, `dev`, `lint`, `typecheck`, `test`), `tsconfig.base.json` (`strict: true`, `noUncheckedIndexedAccess: true`), `eslint.config.mjs`, `.prettierrc`, `.gitignore`, `.env.example`, and `docker-compose.yml` (`postgres:16-alpine` on `5432`) exist.
+- [x] `packages/shared` has zero Node-only or browser-only runtime dependencies and exports `healthResponseSchema`.
+- [x] `health.schema.spec.ts` passes under Vitest.
 
 **Verification:**
-- [ ] Tests pass: `pnpm --filter @qui-offre-quoi/shared test`
-- [ ] Build succeeds: `pnpm --filter @qui-offre-quoi/shared build`
-- [ ] Manual check: `docker compose up -d` starts PostgreSQL 16 cleanly and `docker compose ps` reports healthy status.
+- [x] Tests pass: `pnpm --filter @qui-offre-quoi/shared test`
+- [x] Build succeeds: `pnpm --filter @qui-offre-quoi/shared build`
+- [x] Manual check: `docker compose up -d` starts PostgreSQL 16 cleanly and `docker compose ps` reports healthy status. (Verified with rootless `podman compose`; the Docker socket requires root on this host.)
 
 **Dependencies:** None
 

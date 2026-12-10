@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: qui-offre-quoi-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: qoq
+      POSTGRES_PASSWORD: qoq
+      POSTGRES_DB: qui_offre_quoi
+    ports:
+      - '5432:5432'
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ['CMD-SHELL', 'pg_isready -U qoq -d qui_offre_quoi']
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  postgres_data:

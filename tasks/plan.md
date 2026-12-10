@@ -24,7 +24,7 @@ Build the **Qui Offre Quoi** MVP as a `pnpm` + Turborepo monorepo (`packages/sha
 ## Task List
 
 ### Phase 1: Workspace Foundation (`workspace-foundation`)
-- [ ] Task 1: Initialize monorepo tooling, Docker Compose, and `packages/shared` scaffold
+- [x] Task 1: Initialize monorepo tooling, Docker Compose, and `packages/shared` scaffold
 - [ ] Task 2: Scaffold `apps/api` core configuration, Drizzle DB module, and `ZodValidationPipe`
 - [ ] Task 3: Implement `GET /api/health` endpoint with unit and PostgreSQL integration tests
 - [ ] Task 4: Scaffold `apps/web` with Vite, Tailwind CSS v4, `shadcn/ui`, and French layout shell
