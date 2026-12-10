@@ -61,14 +61,14 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 **Description:** Implement `GET /api/health` verifying PostgreSQL connectivity (`SELECT 1`), returning `200` `{ status: 'ok', db: 'up' }` when reachable and `503` when the DB check fails. Configure `vitest.int.config.ts` and `.env.test` for Supertest integration tests against PostgreSQL.
 
 **Acceptance criteria:**
-- [ ] `GET /api/health` returns `200 OK` `{ status: 'ok', db: 'up' }` against live PostgreSQL.
-- [ ] Mocked DB failure unit test verifies `503 Service Unavailable` response.
-- [ ] `test:int` script runs Vitest + Supertest cleanly against PostgreSQL.
+- [x] `GET /api/health` returns `200 OK` `{ status: 'ok', db: 'up' }` against live PostgreSQL.
+- [x] Mocked DB failure unit test verifies `503 Service Unavailable` response.
+- [x] `test:int` script runs Vitest + Supertest cleanly against PostgreSQL.
 
 **Verification:**
-- [ ] Tests pass: `pnpm --filter @qui-offre-quoi/api test && pnpm --filter @qui-offre-quoi/api test:int`
-- [ ] Build succeeds: `pnpm --filter @qui-offre-quoi/api build`
-- [ ] Manual check: `curl -i http://localhost:3000/api/health` returns `200` with `{ "status": "ok", "db": "up" }`.
+- [x] Tests pass: `pnpm --filter @qui-offre-quoi/api test && pnpm --filter @qui-offre-quoi/api test:int`
+- [x] Build succeeds: `pnpm --filter @qui-offre-quoi/api build`
+- [x] Manual check: `curl -i http://localhost:3000/api/health` returns `200` with `{ "status": "ok", "db": "up" }`.
 
 **Dependencies:** Task 2
 
