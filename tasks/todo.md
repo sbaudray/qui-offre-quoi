@@ -34,14 +34,14 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 **Description:** Create the NestJS 11 application skeleton (`apps/api`) with Zod environment validation on startup (`env.schema.ts`), Drizzle ORM PostgreSQL client (`db/index.ts`, `db/schema/index.ts`, `drizzle.config.ts`), `ZodValidationPipe` returning structured `VALIDATION_ERROR` payloads, Vitest SWC config, and `main.ts` (`PORT`, global `/api` prefix, `cookie-parser`, CORS for `WEB_ORIGIN`).
 
 **Acceptance criteria:**
-- [ ] Invalid environment variables fail fast on API bootstrap via `env.schema.ts` (verified by unit test).
-- [ ] `ZodValidationPipe` validates payloads and throws `BadRequestException` with `{ code: 'VALIDATION_ERROR', message, issues }` (verified by unit test).
-- [ ] Drizzle client connects using `DATABASE_URL` and `drizzle.config.ts` targets `src/db/schema/index.ts` and `./drizzle`.
+- [x] Invalid environment variables fail fast on API bootstrap via `env.schema.ts` (verified by unit test).
+- [x] `ZodValidationPipe` validates payloads and throws `BadRequestException` with `{ code: 'VALIDATION_ERROR', message, issues }` (verified by unit test).
+- [x] Drizzle client connects using `DATABASE_URL` and `drizzle.config.ts` targets `src/db/schema/index.ts` and `./drizzle`.
 
 **Verification:**
-- [ ] Tests pass: `pnpm --filter @qui-offre-quoi/api test`
-- [ ] Build succeeds: `pnpm --filter @qui-offre-quoi/api build`
-- [ ] Manual check: `pnpm --filter @qui-offre-quoi/api typecheck` exits `0`.
+- [x] Tests pass: `pnpm --filter @qui-offre-quoi/api test`
+- [x] Build succeeds: `pnpm --filter @qui-offre-quoi/api build`
+- [x] Manual check: `pnpm --filter @qui-offre-quoi/api typecheck` exits `0`.
 
 **Dependencies:** Task 1
 
