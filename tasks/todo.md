@@ -86,14 +86,14 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 **Description:** Create the React 19 + Vite 6 frontend (`apps/web`) with Tailwind CSS v4 (`@tailwindcss/vite`), `shadcn/ui` (`components.json` with `new-york` style, `rsc: false`, CSS variables), `@/*` path resolution, `cn()` utility, baseline `Button` primitive, TanStack Query + React Router setup, `/api` Vite proxy, French shell (`"Qui Offre Quoi ?"`), and API health connectivity indicator + smoke render test.
 
 **Acceptance criteria:**
-- [ ] `apps/web/components.json`, `src/lib/utils.ts` (`cn`), `src/components/ui/button.tsx`, and `@/` alias work cleanly (ready for `pnpm dlx shadcn@latest add`).
-- [ ] `App.tsx` renders French header `"Qui Offre Quoi ?"` and checks `/api/health` via TanStack Query.
-- [ ] Smoke render test (`App.spec.tsx`) passes under Vitest.
+- [x] `apps/web/components.json`, `src/lib/utils.ts` (`cn`), `src/components/ui/button.tsx`, and `@/` alias work cleanly (ready for `pnpm dlx shadcn@latest add`).
+- [x] `App.tsx` renders French header `"Qui Offre Quoi ?"` and checks `/api/health` via TanStack Query.
+- [x] Smoke render test (`App.spec.tsx`) passes under Vitest.
 
 **Verification:**
-- [ ] Tests pass: `pnpm --filter @qui-offre-quoi/web test`
-- [ ] Build succeeds: `pnpm --filter @qui-offre-quoi/web build`
-- [ ] Manual check: `pnpm dev` and opening `http://localhost:5173` renders `"Qui Offre Quoi ?"` with styled `Button` and zero console errors.
+- [x] Tests pass: `pnpm --filter @qui-offre-quoi/web test`
+- [x] Build succeeds: `pnpm --filter @qui-offre-quoi/web build`
+- [x] Manual check: `pnpm dev` and opening `http://localhost:5173` renders `"Qui Offre Quoi ?"` with styled `Button` and zero console errors.
 
 **Dependencies:** Task 1, Task 3
 

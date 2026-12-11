@@ -27,12 +27,12 @@ Build the **Qui Offre Quoi** MVP as a `pnpm` + Turborepo monorepo (`packages/sha
 - [x] Task 1: Initialize monorepo tooling, Docker Compose, and `packages/shared` scaffold
 - [x] Task 2: Scaffold `apps/api` core configuration, Drizzle DB module, and `ZodValidationPipe`
 - [x] Task 3: Implement `GET /api/health` endpoint with unit and PostgreSQL integration tests
-- [ ] Task 4: Scaffold `apps/web` with Vite, Tailwind CSS v4, `shadcn/ui`, and French layout shell
+- [x] Task 4: Scaffold `apps/web` with Vite, Tailwind CSS v4, `shadcn/ui`, and French layout shell
 
 ### Checkpoint 1: Workspace Foundation (After Tasks 1-4)
-- [ ] `docker compose up -d` starts PostgreSQL 16 cleanly
-- [ ] `pnpm build`, `pnpm typecheck`, `pnpm lint`, `pnpm test`, and `pnpm --filter @qui-offre-quoi/api test:int` pass
-- [ ] `pnpm dev` renders `"Qui Offre Quoi ?"` at `http://localhost:5173` with healthy `/api/health` status and zero console errors
+- [x] `docker compose up -d` starts PostgreSQL 16 cleanly
+- [x] `pnpm build`, `pnpm typecheck`, `pnpm lint`, `pnpm test`, and `pnpm --filter @qui-offre-quoi/api test:int` pass
+- [x] `pnpm dev` renders `"Qui Offre Quoi ?"` at `http://localhost:5173` with healthy `/api/health` status and zero console errors
 
 ### Phase 2: Family Identity (`family-identity`)
 - [ ] Task 5: Define `family-identity` shared schemas, deterministic avatar helper, and Drizzle tables
