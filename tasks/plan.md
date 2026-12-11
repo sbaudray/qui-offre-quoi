@@ -25,7 +25,7 @@ Build the **Qui Offre Quoi** MVP as a `pnpm` + Turborepo monorepo (`packages/sha
 
 ### Phase 1: Workspace Foundation (`workspace-foundation`)
 - [x] Task 1: Initialize monorepo tooling, Docker Compose, and `packages/shared` scaffold
-- [x] Task 2: Scaffold `apps/api` core configuration, Drizzle DB module, and `ZodValidationPipe`
+- [x] Task 2: Scaffold `apps/api` core configuration and Drizzle DB module
 - [x] Task 3: Implement `GET /api/health` endpoint with unit and PostgreSQL integration tests
 - [x] Task 4: Scaffold `apps/web` with Vite, Tailwind CSS v4, `shadcn/ui`, and French layout shell
 
@@ -77,7 +77,7 @@ Build the **Qui Offre Quoi** MVP as a `pnpm` + Turborepo monorepo (`packages/sha
 
 | Risk | Impact | Mitigation |
 |---|---|---|
-| `pnpm@9.x` not installed on `PATH` | High | Install/enable `pnpm@9.x` before Task 1 and verify `pnpm -v`. |
+| `pnpm@12.x` not installed on `PATH` | High | Install/enable `pnpm@12.x` before Task 1 and verify `pnpm -v`. |
 | Vitest esbuild stripping NestJS DI metadata | High | Configure `unplugin-swc` in `apps/api/vitest*.config.ts` and verify DI in Tasks 2–3. |
 | Circular NestJS module dependency (`WishlistsModule` ↔ `ClaimsModule`) | Med | Use `WISHLIST_CLAIM_READER` interface + acyclic `ClaimsReaderModule`. |
 | Anti-spoiler regression leaking `claim` to item owner | High | Enforce separate DTOs (`OwnWishlistItemDto`), skip DB join when `viewerId === ownerId`, and assert JSON key absence in `claims.int-spec.ts`. |
@@ -85,4 +85,4 @@ Build the **Qui Offre Quoi** MVP as a `pnpm` + Turborepo monorepo (`packages/sha
 
 ## Prerequisites / Open Questions
 
-- Ensure `pnpm@9.x` is installed/enabled on `PATH` before executing Task 1 (current machine has `node v26.13.1` and `docker`, but no `pnpm` binary on `PATH`).
+- Ensure `pnpm@12.x` is installed/enabled on `PATH` before executing Task 1 (current machine has `node v26.13.1` and `docker`, but no `pnpm` binary on `PATH`).

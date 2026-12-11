@@ -1,15 +1,15 @@
 import { Module } from '@nestjs/common';
 import { ConfigModule } from '@nestjs/config';
 
-import { validateEnv } from './config/env.schema';
-import { DatabaseModule } from './db/database.module';
-import { HealthModule } from './health/health.module';
+import { envSchema } from './config/env.schema.js';
+import { DatabaseModule } from './db/database.module.js';
+import { HealthModule } from './health/health.module.js';
 
 @Module({
   imports: [
     ConfigModule.forRoot({
       isGlobal: true,
-      validate: validateEnv,
+      validationSchema: envSchema,
       envFilePath: ['.env.local', '.env', '../../.env.local', '../../.env'],
     }),
     DatabaseModule,

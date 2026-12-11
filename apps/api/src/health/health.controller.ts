@@ -1,6 +1,6 @@
 import { Controller, Get, ServiceUnavailableException } from '@nestjs/common';
 
-import { DatabaseService } from '../db/database.service';
+import { DatabaseService } from '../db/database.service.js';
 
 interface HealthResponse {
   status: 'ok';

@@ -6,7 +6,7 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 
 ## Task 1: Initialize monorepo tooling, Docker Compose, and `packages/shared` scaffold
 
-**Description:** Set up root `pnpm` + Turborepo workspace configuration, strict TypeScript base config, ESLint 9 flat config + Prettier, `.env.example`, `.gitignore`, and `docker-compose.yml` for PostgreSQL 16, along with the `packages/shared` package skeleton and a baseline health contract schema + unit test.
+**Description:** Set up root `pnpm` + Turborepo workspace configuration, strict TypeScript base config, ESLint 10 flat config + Prettier, `.env.example`, `.gitignore`, and `docker-compose.yml` for PostgreSQL 16, along with the `packages/shared` package skeleton and a baseline health contract schema + unit test.
 
 **Acceptance criteria:**
 - [x] Root `pnpm-workspace.yaml`, `turbo.json` (`build`, `dev`, `lint`, `typecheck`, `test`), `tsconfig.base.json` (`strict: true`, `noUncheckedIndexedAccess: true`), `eslint.config.mjs`, `.prettierrc`, `.gitignore`, `.env.example`, and `docker-compose.yml` (`postgres:16-alpine` on `5432`) exist.
@@ -29,13 +29,12 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 
 ---
 
-## Task 2: Scaffold `apps/api` core configuration, Drizzle DB module, and `ZodValidationPipe`
+## Task 2: Scaffold `apps/api` core configuration and Drizzle DB module
 
-**Description:** Create the NestJS 11 application skeleton (`apps/api`) with Zod environment validation on startup (`env.schema.ts`), Drizzle ORM PostgreSQL client (`db/index.ts`, `db/schema/index.ts`, `drizzle.config.ts`), `ZodValidationPipe` returning structured `VALIDATION_ERROR` payloads, Vitest SWC config, and `main.ts` (`PORT`, global `/api` prefix, `cookie-parser`, CORS for `WEB_ORIGIN`).
+**Description:** Create the NestJS 12 application skeleton (`apps/api`) with Zod environment validation on startup (`env.schema.ts`), Drizzle ORM PostgreSQL client (`db/index.ts`, `db/schema/index.ts`, `drizzle.config.ts`), Vitest SWC config, and `main.ts` (`PORT`, global `/api` prefix, `cookie-parser`, CORS for `WEB_ORIGIN`).
 
 **Acceptance criteria:**
 - [x] Invalid environment variables fail fast on API bootstrap via `env.schema.ts` (verified by unit test).
-- [x] `ZodValidationPipe` validates payloads and throws `BadRequestException` with `{ code: 'VALIDATION_ERROR', message, issues }` (verified by unit test).
 - [x] Drizzle client connects using `DATABASE_URL` and `drizzle.config.ts` targets `src/db/schema/index.ts` and `./drizzle`.
 
 **Verification:**
@@ -49,7 +48,6 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 - `apps/api/package.json`, `apps/api/tsconfig.json`, `apps/api/nest-cli.json`, `apps/api/drizzle.config.ts`, `apps/api/vitest.config.ts`
 - `apps/api/src/config/env.schema.ts`, `apps/api/src/config/env.schema.spec.ts`
 - `apps/api/src/db/index.ts`, `apps/api/src/db/schema/index.ts`
-- `apps/api/src/common/pipes/zod-validation.pipe.ts`, `apps/api/src/common/pipes/zod-validation.pipe.spec.ts`
 - `apps/api/src/app.module.ts`, `apps/api/src/main.ts`
 
 **Estimated scope:** Medium (API skeleton)
@@ -83,7 +81,7 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 
 ## Task 4: Scaffold `apps/web` with Vite, Tailwind CSS v4, `shadcn/ui`, and French layout shell
 
-**Description:** Create the React 19 + Vite 7 frontend (`apps/web`) with Tailwind CSS v4 (`@tailwindcss/vite`), `shadcn/ui` (`components.json` with `new-york` style, `rsc: false`, CSS variables), `@/*` path resolution, `cn()` utility, baseline `Button` primitive, TanStack Query + React Router setup, `/api` Vite proxy, French shell (`"Qui Offre Quoi ?"`), and API health connectivity indicator + smoke render test.
+**Description:** Create the React 19 + Vite 8 frontend (`apps/web`) with Tailwind CSS v4 (`@tailwindcss/vite`), `shadcn/ui` (`components.json` with `new-york` style, `rsc: false`, CSS variables), `@/*` path resolution, `cn()` utility, baseline `Button` primitive, TanStack Query + React Router setup, `/api` Vite proxy, French shell (`"Qui Offre Quoi ?"`), and API health connectivity indicator + smoke render test.
 
 **Acceptance criteria:**
 - [x] `apps/web/components.json`, `src/lib/utils.ts` (`cn`), `src/components/ui/button.tsx`, and `@/` alias work cleanly (ready for `pnpm dlx shadcn@latest add`).

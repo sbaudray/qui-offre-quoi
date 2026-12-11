@@ -2,6 +2,7 @@
   "name": "@qui-offre-quoi/api",
   "version": "0.0.0",
   "private": true,
+  "type": "module",
   "description": "NestJS API for Qui Offre Quoi",
   "scripts": {
     "build": "nest build",
@@ -15,30 +16,30 @@
     "db:studio": "drizzle-kit studio"
   },
   "dependencies": {
-    "@nestjs/common": "11.2.12",
-    "@nestjs/config": "4.0.4",
-    "@nestjs/core": "11.2.12",
-    "@nestjs/platform-express": "11.2.12",
+    "@nestjs/common": "12.6.3",
+    "@nestjs/config": "12.1.1",
+    "@nestjs/core": "12.6.3",
+    "@nestjs/platform-express": "12.6.3",
     "cookie-parser": "1.4.7",
     "drizzle-orm": "0.45.4",
     "pg": "8.23.1",
     "reflect-metadata": "0.2.2",
     "rxjs": "7.8.2",
-    "zod": "3.25.76"
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@nestjs/cli": "11.0.24",
-    "@nestjs/testing": "11.2.12",
+    "@nestjs/cli": "12.0.15",
+    "@nestjs/testing": "12.6.3",
     "@swc/core": "1.16.30",
     "@types/cookie-parser": "1.4.10",
-    "@types/node": "22.20.8",
+    "@types/node": "26.6.11",
     "@types/pg": "8.23.1",
     "@types/supertest": "7.2.1",
     "drizzle-kit": "0.31.11",
-    "eslint": "9.39.5",
+    "eslint": "10.16.0",
     "supertest": "7.3.2",
-    "typescript": "5.9.3",
-    "unplugin-swc": "1.5.9",
-    "vitest": "3.2.7"
+    "typescript": "6.0.3",
+    "unplugin-swc": "2.0.0",
+    "vitest": "5.1.2"
   }
 }

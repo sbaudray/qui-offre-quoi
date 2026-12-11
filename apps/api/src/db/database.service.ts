@@ -2,7 +2,7 @@ import { Injectable, type OnApplicationShutdown } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
 import type { Pool } from 'pg';
 
-import { createDatabase, type Database, type DatabaseConnection } from './index';
+import { createDatabase, type Database, type DatabaseConnection } from './index.js';
 
 @Injectable()
 export class DatabaseService implements OnApplicationShutdown {

@@ -1,12 +1,12 @@
 import { Test } from '@nestjs/testing';
 import { describe, expect, it } from 'vitest';
 
-import { DatabaseService } from './db/database.service';
+import { DatabaseService } from './db/database.service.js';
 
 describe('AppModule', () => {
   it('resolves services through NestJS dependency injection', async () => {
     process.env.DATABASE_URL = 'postgresql://qoq:qoq@localhost:5432/qui_offre_quoi';
-    const { AppModule } = await import('./app.module');
+    const { AppModule } = await import('./app.module.js');
 
     const moduleRef = await Test.createTestingModule({ imports: [AppModule] }).compile();
 

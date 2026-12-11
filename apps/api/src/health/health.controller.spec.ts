@@ -3,8 +3,8 @@ import { Test } from '@nestjs/testing';
 import request from 'supertest';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { DatabaseService } from '../db/database.service';
-import { HealthController } from './health.controller';
+import { DatabaseService } from '../db/database.service.js';
+import { HealthController } from './health.controller.js';
 
 describe('GET /api/health', () => {
   let app: INestApplication;
@@ -15,7 +15,7 @@ describe('GET /api/health', () => {
 
     const moduleRef = await Test.createTestingModule({
       controllers: [HealthController],
-      providers: [{ provide: DatabaseService, useValue: { isHealthy: isHealthyFn} }],
+      providers: [{ provide: DatabaseService, useValue: { isHealthy: isHealthyFn } }],
     }).compile();
 
     app = moduleRef.createNestApplication();
