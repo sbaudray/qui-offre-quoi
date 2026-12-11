@@ -1,3 +1,3 @@
-export * from './schemas/auth.schema';
-export * from './schemas/health.schema';
-export * from './utils/avatar';
+export * from './schemas/auth.schema.js';
+export * from './schemas/health.schema.js';
+export * from './utils/avatar.js';
