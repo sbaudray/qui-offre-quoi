@@ -117,14 +117,14 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 **Description:** Implement `packages/shared/src/schemas/auth.schema.ts` (email normalization, `displayName` 2–50 chars, `family.name` 2–80 chars, DTO types) and `getAvatarColor(displayName)` helper with unit tests, plus the Drizzle PostgreSQL schema (`users`, `families`, `family_memberships`, `invitations`, `magic_link_tokens`, `sessions`) and initial SQL migration.
 
 **Acceptance criteria:**
-- [ ] `auth.schema.spec.ts` verifies email trimming/lowercasing and length bounds for `displayName` and `family.name`.
-- [ ] `avatar.spec.ts` verifies `getAvatarColor(displayName)` determinism and palette bounds.
-- [ ] Drizzle migration generates cleanly and `db:migrate` creates all 6 tables with expected FKs, `UNIQUE` constraints, and indexes.
+- [x] `auth.schema.spec.ts` verifies email trimming/lowercasing and length bounds for `displayName` and `family.name`.
+- [x] `avatar.spec.ts` verifies `getAvatarColor(displayName)` determinism and palette bounds.
+- [x] Drizzle migration generates cleanly and `db:migrate` creates all 6 tables with expected FKs, `UNIQUE` constraints, and indexes.
 
 **Verification:**
-- [ ] Tests pass: `pnpm --filter @qui-offre-quoi/shared test`
-- [ ] Build succeeds: `pnpm --filter @qui-offre-quoi/shared build && pnpm --filter @qui-offre-quoi/api db:generate && pnpm --filter @qui-offre-quoi/api db:migrate`
-- [ ] Manual check: Inspect generated SQL migration in `apps/api/drizzle/` for expected constraints and indexes.
+- [x] Tests pass: `pnpm --filter @qui-offre-quoi/shared test`
+- [x] Build succeeds: `pnpm --filter @qui-offre-quoi/shared build && pnpm --filter @qui-offre-quoi/api db:generate && pnpm --filter @qui-offre-quoi/api db:migrate`
+- [x] Manual check: Inspect generated SQL migration in `apps/api/drizzle/` for expected constraints and indexes.
 
 **Dependencies:** Checkpoint 1
 
