@@ -19,7 +19,7 @@ Establish the `pnpm` + Turborepo monorepo, local PostgreSQL Docker environment, 
 
 - **Runtime & Package Manager**: Node.js `>=22` LTS, `pnpm@9.x`, `turbo@2.x`, TypeScript `5.x` (strict mode)
 - **Backend (`apps/api`)**: NestJS `11.x`, `drizzle-orm`, `drizzle-kit`, `pg`, `zod`, `cookie-parser`, `@nestjs/config`
-- **Frontend (`apps/web`)**: React `19.x`, Vite `6.x`, Tailwind CSS `4.x` (`@tailwindcss/vite`, CSS-first config), `shadcn/ui` (`style: "new-york"`, Radix UI primitives, `class-variance-authority`, `clsx`, `tailwind-merge`, `tw-animate-css`), `@tanstack/react-query` `5.x`, `react-router-dom` `7.x`, `lucide-react`
+- **Frontend (`apps/web`)**: React `19.x`, Vite `7.x`, Tailwind CSS `4.x` (`@tailwindcss/vite`, CSS-first config), `shadcn/ui` (`style: "new-york"`, Radix UI primitives, `class-variance-authority`, `clsx`, `tailwind-merge`, `tw-animate-css`), `@tanstack/react-query` `5.x`, `react-router-dom` `7.x`, `lucide-react`
 - **Shared (`packages/shared`)**: `zod` `3.x`
 - **Tooling**: ESLint `9.x` (flat config), Prettier `3.x`, Vitest `3.x` (shared + web + api unit tests), Supertest (api integration tests)
 - **Database**: PostgreSQL `16-alpine` via Docker Compose

@@ -83,7 +83,7 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 
 ## Task 4: Scaffold `apps/web` with Vite, Tailwind CSS v4, `shadcn/ui`, and French layout shell
 
-**Description:** Create the React 19 + Vite 6 frontend (`apps/web`) with Tailwind CSS v4 (`@tailwindcss/vite`), `shadcn/ui` (`components.json` with `new-york` style, `rsc: false`, CSS variables), `@/*` path resolution, `cn()` utility, baseline `Button` primitive, TanStack Query + React Router setup, `/api` Vite proxy, French shell (`"Qui Offre Quoi ?"`), and API health connectivity indicator + smoke render test.
+**Description:** Create the React 19 + Vite 7 frontend (`apps/web`) with Tailwind CSS v4 (`@tailwindcss/vite`), `shadcn/ui` (`components.json` with `new-york` style, `rsc: false`, CSS variables), `@/*` path resolution, `cn()` utility, baseline `Button` primitive, TanStack Query + React Router setup, `/api` Vite proxy, French shell (`"Qui Offre Quoi ?"`), and API health connectivity indicator + smoke render test.
 
 **Acceptance criteria:**
 - [x] `apps/web/components.json`, `src/lib/utils.ts` (`cn`), `src/components/ui/button.tsx`, and `@/` alias work cleanly (ready for `pnpm dlx shadcn@latest add`).
