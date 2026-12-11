@@ -142,14 +142,14 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 **Description:** Extend `env.schema.ts` with `ALLOW_SELF_SIGNUP`, `MAIL_PROVIDER`, `RESEND_API_KEY` (required when `MAIL_PROVIDER=resend`), `MAIL_FROM`, and `MAIL_SUBJECT_PREFIX`. Build `MailerModule` with `MAIL_ADAPTER` interface, `ConsoleMailerAdapter` (logs link via NestJS `Logger`), `ResendMailerAdapter` (uses `resend` SDK without logging raw URLs), and `MailerService` French email builders.
 
 **Acceptance criteria:**
-- [ ] Startup validation fails if `MAIL_PROVIDER=resend` and `RESEND_API_KEY` is missing/empty, and passes when `MAIL_PROVIDER=console`.
-- [ ] `MailerService` applies `MAIL_SUBJECT_PREFIX` and `MAIL_FROM` and selects the configured adapter.
-- [ ] `ResendMailerAdapter` never logs raw magic-link or invitation token URLs.
+- [x] Startup validation fails if `MAIL_PROVIDER=resend` and `RESEND_API_KEY` is missing/empty, and passes when `MAIL_PROVIDER=console`.
+- [x] `MailerService` applies `MAIL_SUBJECT_PREFIX` and `MAIL_FROM` and selects the configured adapter.
+- [x] `ResendMailerAdapter` never logs raw magic-link or invitation token URLs.
 
 **Verification:**
-- [ ] Tests pass: `pnpm --filter @qui-offre-quoi/api test` (`env.schema.spec.ts`, `mailer.service.spec.ts`)
-- [ ] Build succeeds: `pnpm --filter @qui-offre-quoi/api build`
-- [ ] Manual check: Verify `MAIL_PROVIDER=resend` without `RESEND_API_KEY` throws Zod startup error.
+- [x] Tests pass: `pnpm --filter @qui-offre-quoi/api test` (`env.schema.spec.ts`, `mailer.service.spec.ts`)
+- [x] Build succeeds: `pnpm --filter @qui-offre-quoi/api build`
+- [x] Manual check: Verify `MAIL_PROVIDER=resend` without `RESEND_API_KEY` throws Zod startup error.
 
 **Dependencies:** Task 2
 

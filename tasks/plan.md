@@ -36,7 +36,7 @@ Build the **Qui Offre Quoi** MVP as a `pnpm` + Turborepo monorepo (`packages/sha
 
 ### Phase 2: Family Identity (`family-identity`)
 - [x] Task 5: Define `family-identity` shared schemas, deterministic avatar helper, and Drizzle tables
-- [ ] Task 6: Implement adapter-based `MailerModule` (`ConsoleMailerAdapter` & `ResendMailerAdapter`)
+- [x] Task 6: Implement adapter-based `MailerModule` (`ConsoleMailerAdapter` & `ResendMailerAdapter`)
 - [ ] Task 7: Implement passwordless magic-link auth, session guards, and `seed:admin` CLI
 - [ ] Task 8: Implement frontend login, magic-link verification, and profile setup (`/connexion`, `/auth/verify`)
 
