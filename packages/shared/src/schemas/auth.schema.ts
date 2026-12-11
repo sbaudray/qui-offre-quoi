@@ -58,7 +58,14 @@ export interface FamilyMemberDto {
   joinedAt: string;
 }
 
+export interface AuthFamilySummaryDto {
+  id: string;
+  name: string;
+  role: FamilyRole;
+  joinedAt: string;
+}
+
 export interface AuthMeDto {
   user: AuthUserDto;
-  families: FamilySummaryDto[];
+  families: AuthFamilySummaryDto[];
 }
