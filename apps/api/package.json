@@ -13,7 +13,8 @@
     "test:int": "vitest run --config vitest.int.config.ts",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
-    "db:studio": "drizzle-kit studio"
+    "db:studio": "drizzle-kit studio",
+    "seed:admin": "nest build && node dist/db/seed-admin.js"
   },
   "dependencies": {
     "@qui-offre-quoi/shared": "workspace:*",
