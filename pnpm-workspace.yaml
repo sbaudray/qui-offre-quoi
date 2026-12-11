@@ -9,3 +9,4 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - '@types/node@22.20.8'
   - lucide-react@1.90.0
+  - resend@6.43.2
