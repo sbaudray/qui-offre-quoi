@@ -167,14 +167,14 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 **Description:** Build `AuthModule`, `AuthService`, `AuthController`, `AuthGuard`, and `@CurrentUser()` covering `POST /api/auth/magic-link` (respecting `ALLOW_SELF_SIGNUP`, anti-enumeration `200 { sent: true }`), `POST /api/auth/magic-link/verify` (atomic single-use check, auto-user creation from local-part with `needsProfileSetup: true`, 30d `qoq_session` cookie), `GET /api/auth/me`, `PATCH /api/auth/me`, and `POST /api/auth/logout`. Add `db/seed-admin.ts` CLI for private deployments.
 
 **Acceptance criteria:**
-- [ ] Magic-link and session tokens are stored exclusively as SHA-256 hashes; `verify` marks `used_at` atomically (`WHERE used_at IS NULL AND expires_at > now()`).
-- [ ] `qoq_session` sets `HttpOnly`, `SameSite=Lax`, `Path=/` (and `Secure` when `NODE_ENV=production`).
-- [ ] `auth.service.spec.ts` verifies token hashing, expiration, and local-part clamping; `seed:admin` creates an initial user and family cleanly.
+- [x] Magic-link and session tokens are stored exclusively as SHA-256 hashes; `verify` marks `used_at` atomically (`WHERE used_at IS NULL AND expires_at > now()`).
+- [x] `qoq_session` sets `HttpOnly`, `SameSite=Lax`, `Path=/` (and `Secure` when `NODE_ENV=production`).
+- [x] `auth.service.spec.ts` verifies token hashing, expiration, and local-part clamping; `seed:admin` creates an initial user and family cleanly.
 
 **Verification:**
-- [ ] Tests pass: `pnpm --filter @qui-offre-quoi/api test` (`auth.service.spec.ts`)
-- [ ] Build succeeds: `pnpm --filter @qui-offre-quoi/api build`
-- [ ] Manual check: Run `pnpm --filter @qui-offre-quoi/api seed:admin -- --email admin@famille.local --name "Sophie" --family "Famille Dupont"`.
+- [x] Tests pass: `pnpm --filter @qui-offre-quoi/api test` (`auth.service.spec.ts`)
+- [x] Build succeeds: `pnpm --filter @qui-offre-quoi/api build`
+- [x] Manual check: Run `pnpm --filter @qui-offre-quoi/api seed:admin -- --email admin@famille.local --name "Sophie" --family "Famille Dupont"`.
 
 **Dependencies:** Task 5, Task 6
 
