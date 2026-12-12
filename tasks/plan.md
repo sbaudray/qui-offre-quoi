@@ -38,7 +38,7 @@ Build the **Qui Offre Quoi** MVP as a `pnpm` + Turborepo monorepo (`packages/sha
 - [x] Task 5: Define `family-identity` shared schemas, deterministic avatar helper, and Drizzle tables
 - [x] Task 6: Implement adapter-based `MailerModule` (`ConsoleMailerAdapter` & `ResendMailerAdapter`)
 - [x] Task 7: Implement passwordless magic-link auth, session guards, and `seed:admin` CLI
-- [ ] Task 8: Implement frontend login, magic-link verification, and profile setup (`/connexion`, `/auth/verify`)
+- [x] Task 8: Implement frontend login, magic-link verification, and profile setup (`/connexion`, `/auth/verify`)
 
 ### Checkpoint 2: Authentication & Mailer (After Tasks 5-8)
 - [ ] Magic-link login and profile setup work end-to-end with `MAIL_PROVIDER=console`

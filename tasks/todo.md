@@ -192,14 +192,14 @@ Target task breakdown derived from `spec/capability-map.md` and `spec/SPEC-*.md`
 **Description:** Build frontend auth context (`AuthContext.tsx`), API client functions (`features/auth/api.ts`), `/connexion` (`LoginPage.tsx` with French confirmation state *"Vérifiez votre boîte mail..."*), `/auth/verify` (`VerifyMagicLinkPage.tsx` submitting `POST` token and handling `needsProfileSetup` *Prénom / Pseudo* prompt via `PATCH /api/auth/me`), and protected route redirect to `/connexion` + logout action.
 
 **Acceptance criteria:**
-- [ ] `/auth/verify` consumes the token strictly via `POST` (never `GET`) and prompts for *Prénom / Pseudo* whenever `needsProfileSetup` is `true` (including on `GET /api/auth/me` refresh).
-- [ ] Unauthenticated navigation to protected routes redirects to `/connexion`.
-- [ ] Completed verification redirects to `/f/:lastFamilyId/ma-liste` (or `/familles/nouvelle` if 0 families).
+- [x] `/auth/verify` consumes the token strictly via `POST` (never `GET`) and prompts for *Prénom / Pseudo* whenever `needsProfileSetup` is `true` (including on `GET /api/auth/me` refresh).
+- [x] Unauthenticated navigation to protected routes redirects to `/connexion`.
+- [x] Completed verification redirects to `/f/:lastFamilyId/ma-liste` (or `/familles/nouvelle` if 0 families).
 
 **Verification:**
-- [ ] Tests pass: `pnpm --filter @qui-offre-quoi/web test`
-- [ ] Build succeeds: `pnpm --filter @qui-offre-quoi/web build && pnpm --filter @qui-offre-quoi/web typecheck`
-- [ ] Manual check: Request magic link at `/connexion`, open logged `/auth/verify?token=...` URL, complete *Prénom / Pseudo*, and verify session persists across refresh.
+- [x] Tests pass: `pnpm --filter @qui-offre-quoi/web test`
+- [x] Build succeeds: `pnpm --filter @qui-offre-quoi/web build && pnpm --filter @qui-offre-quoi/web typecheck`
+- [x] Manual check: Request magic link at `/connexion`, open logged `/auth/verify?token=...` URL, complete *Prénom / Pseudo*, and verify session persists across refresh. (Verified against the running API + Vite dev servers with `MAIL_PROVIDER=console`; UI behavior covered by Vitest.)
 
 **Dependencies:** Task 4, Task 7
 
